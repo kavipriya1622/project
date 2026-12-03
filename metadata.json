@@ -1,0 +1,6 @@
+{
+  "name": "PolicyDesk",
+  "description": "Internal company policy assistant for employees with source-cited answers, department access controls, and helpdesk ticket drafting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
